@@ -2,7 +2,7 @@
 
 ## Kurum
 
-Özel gereksinimli çocuklara eğitim veren **Özel Eğitim ve Rehabilitasyon Merkezi** (ÖERM). Portalda eleman arayan taraftır ve uzun vadede merkez yazılımının da müşterisi olacaktır.
+Özel gereksinimli çocuklara eğitim veren **Özel Eğitim ve Rehabilitasyon Merkezi** (ÖERM). Portalda eleman arayan taraftır ve uzun vadede merkez yazılımının da müşterisi olacaktır. Aynı sahibe ait olsalar da her izinli merkez ayrı bir Kurumdur.
 _Kaçınılacak:_ şirket, firma, işletme
 
 ## Aday
