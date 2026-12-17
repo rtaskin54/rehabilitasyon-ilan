@@ -1,0 +1,30 @@
+# Sözlük
+
+## Kurum
+
+Özel gereksinimli çocuklara eğitim veren **Özel Eğitim ve Rehabilitasyon Merkezi** (ÖERM). Portalda eleman arayan taraftır ve uzun vadede merkez yazılımının da müşterisi olacaktır.
+_Kaçınılacak:_ şirket, firma, işletme
+
+## Aday
+
+Kurumlarda çalışmak için iş arayan meslek elemanı; örneğin özel eğitim öğretmeni, fizyoterapist, psikolog, çocuk gelişimci, okul öncesi öğretmeni veya sınıf öğretmeni.
+_Kaçınılacak:_ eleman (bağlam dışında belirsiz), kullanıcı
+
+## Branş
+
+Adayın mesleki alanı (özel eğitim öğretmeni, fizyoterapist, psikolog vb.). Kurum ilanları ve aday ilanları branşa göre eşleşir.
+_Kaçınılacak:_ pozisyon, unvan
+
+## Kurum İlanı
+
+Bir kurumun belirli bir branşta eleman aradığını bildiren ilan. Kurum üyeliğine bağlıdır ve ücretli olabilir.
+_Kaçınılacak:_ iş ilanı (iki ilan türünü de kapsadığı için belirsiz)
+
+## Aday İlanı
+
+Bir adayın iş aradığını bildirmek için verdiği ücretsiz ilan.
+_Kaçınılacak:_ CV, özgeçmiş (bunlar ilanın eki olabilir, ilanın kendisi değildir)
+
+## Kurum Üyeliği
+
+Kurumun portalda ilan verebilmek için sahip olduğu, ücretli kademeleri olabilen üyelik.
