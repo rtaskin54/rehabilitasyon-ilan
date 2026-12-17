@@ -28,3 +28,8 @@ _Kaçınılacak:_ CV, özgeçmiş (bunlar ilanın eki olabilir, ilanın kendisi 
 ## Kurum Üyeliği
 
 Kurumun portalda ilan verebilmek için sahip olduğu, ücretli kademeleri olabilen üyelik.
+
+## Doğrulanmış Kurum
+
+Portal tarafından gerçek bir ÖERM (veya kabul edilen yakın kurum türü) olduğu teyit edilmiş Kurum. Yalnızca Doğrulanmış Kurumlar Kurum İlanı yayınlayabilir.
+_Kaçınılacak:_ onaylı kurum, rozetli kurum
