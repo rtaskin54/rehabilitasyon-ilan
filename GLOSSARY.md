@@ -33,3 +33,8 @@ Kurumun portalda ilan verebilmek için sahip olduğu, ücretli kademeleri olabil
 
 Portal tarafından gerçek bir ÖERM (veya kabul edilen yakın kurum türü) olduğu teyit edilmiş Kurum. Yalnızca Doğrulanmış Kurumlar Kurum İlanı yayınlayabilir.
 _Kaçınılacak:_ onaylı kurum, rozetli kurum
+
+## Kurum Yetkilisi
+
+Bir Kurum adına portalı kullanan kişi; örneğin kurucu, müdür veya sekreter. Bir Kurumun birden fazla yetkilisi, bir yetkilinin birden fazla Kurumu olabilir. Doğrulama yetkiliye değil Kuruma aittir.
+_Kaçınılacak:_ kurum hesabı, kurum kullanıcısı
